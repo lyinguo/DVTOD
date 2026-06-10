@@ -1,0 +1,9 @@
+logs/
+runs/test
+runs/train
+# train_1000.py
+test-v1.py
+l_draw_boxes.py
+yu测试.py
+batch_detect_rgb_ir_videos.py
+detect_rgb_ir_video.py

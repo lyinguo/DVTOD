@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\lyg\\\\Desktop\\\\工作\\\\1_无人机项目\\\\数据集\\\\code-origin-v1\\\\runs\\\\train\\\\exp12\" -Recurse)",
+      "Bash(Select-Object FullName, Length)"
+    ]
+  }
+}

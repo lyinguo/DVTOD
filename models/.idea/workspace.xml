@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="9a46b81e-2bbd-499b-8dcb-d9814196319e" name="Default Changelist" comment="">
+      <change afterPath="$PROJECT_DIR$/../data/multispectral/my_data.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CBAM.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fuse.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/transformer/resnet.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../plot.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../plot_feature.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../data/GlobalWheat2020.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../data/VisDrone.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../data/argoverse_hd.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../data/coco.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../data/coco128.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../data/images/bus.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../data/images/zidane.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../data/scripts/get_argoverse_hd.sh" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../data/scripts/get_coco.sh" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../data/scripts/get_voc.sh" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../data/voc.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common.py" beforeDir="false" afterPath="$PROJECT_DIR$/common.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/transformer/yolov5l_fusion_add_llvip.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/transformer/my_model.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/transformer/yolov5l_fusion_transformer_FLIR.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/transformer/yolov5l_fusion_transformer_llvip.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/transformer/yolov5l_fusion_transformer_vedai.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/transformer/yolov5l_fusion_transformerx3_llvip.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/transformer/yolov5s_fusion_add_vedai.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/transformer/my_model1.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/transformer/yolov5s_fusion_transformer_vedai.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/transformer/yolov5s_fusion_transformerx3_vedai.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/transformer/yolov5x_fusion_transformer_FLIR.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/transformer/yolov5x_fusion_transformer_FLIR_aligned.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/yolo_test.py" beforeDir="false" afterPath="$PROJECT_DIR$/yolo_test.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/yolov5l.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/yolov5l.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../test.py" beforeDir="false" afterPath="$PROJECT_DIR$/../test.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../train.py" beforeDir="false" afterPath="$PROJECT_DIR$/../train.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../utils/datasets.py" beforeDir="false" afterPath="$PROJECT_DIR$/../utils/datasets.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../utils/loss.py" beforeDir="false" afterPath="$PROJECT_DIR$/../utils/loss.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../utils/plots.py" beforeDir="false" afterPath="$PROJECT_DIR$/../utils/plots.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../video/demo.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../video/demo1.gif" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectId" id="2NuPtN6mknKxIFIk9KzNUyrqOBv" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9a46b81e-2bbd-499b-8dcb-d9814196319e" name="Default Changelist" comment="" />
+      <created>1680511207750</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1680511207750</updated>
+    </task>
+    <servers />
+  </component>
+</project>
